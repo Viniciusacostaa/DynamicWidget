@@ -1,0 +1,41 @@
+﻿<UserControl
+    x:Class="DynamicWidget.Views.InfoView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:views="using:DynamicWidget.Views">
+
+    <!-- Seção da direita: faixa do calendário (mês + 5 dias, hoje no meio) e relógio. Cada parte pode ser
+         desligada nas configurações; o tamanho desta view é definido pela MainWindow. -->
+    <Grid x:ConnectionId='2' x:Name="LayoutRoot">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel x:ConnectionId='3'
+            x:Name="CalendarRow"
+            Height="58"
+            HorizontalAlignment="Center"
+            Orientation="Horizontal"
+            Spacing="12">
+            <TextBlock x:ConnectionId='5'
+                x:Name="MonthText"
+                Margin="0,0,4,4"
+                VerticalAlignment="Bottom"
+                FontSize="26"
+                FontWeight="Bold" />
+            <StackPanel x:ConnectionId='6'
+                x:Name="DaysPanel"
+                VerticalAlignment="Bottom"
+                Orientation="Horizontal"
+                Spacing="8" />
+        </StackPanel>
+
+        <views:ClockView x:ConnectionId='4'
+            x:Name="Clock"
+            Grid.Row="1"
+            Padding="4"
+            DigitalFontSize="30" />
+    </Grid>
+</UserControl>
+
