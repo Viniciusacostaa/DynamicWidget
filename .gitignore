@@ -1,0 +1,21 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+publish/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User and secret files
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+settings.json
+secrets.json
